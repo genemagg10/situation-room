@@ -1,0 +1,32 @@
+{
+  "note": "Cause-and-effect links among the Top 10 forces. Strength is High or Medium as in the source analysis. Mechanisms are copied from that analysis.",
+  "links": [
+    { "id": "hormuz-debt", "from": "hormuz", "to": "debt", "type": "Triggers", "strength": "High", "mech": "The oil and LNG shock lifted US CPI to 3.7% and pushed the Fed into its Dec 9 rate hike." },
+    { "id": "hormuz-climate", "from": "hormuz", "to": "climate", "type": "Accelerates", "strength": "High", "mech": "Fossil price spikes raise power costs near term and speed solar/storage buildout as energy-independence plays." },
+    { "id": "hormuz-taiwan", "from": "hormuz", "to": "taiwan", "type": "Accelerates", "strength": "Medium", "mech": "US carriers, destroyers and munitions diverted to the Gulf weaken western Pacific deterrence." },
+    { "id": "hormuz-uschina", "from": "hormuz", "to": "uschina", "type": "Accelerates", "strength": "Medium", "mech": "Energy and shipping insecurity pushes both blocs toward self-reliant supply chains." },
+    { "id": "uschina-ai", "from": "uschina", "to": "ai", "type": "Constrains", "strength": "High", "mech": "Export controls, chip concentration and mineral licensing shape AI hardware supply and costs." },
+    { "id": "uschina-climate", "from": "uschina", "to": "climate", "type": "Constrains", "strength": "Medium", "mech": "Tariffs and China's 70–90%+ mineral refining dominance raise solar, battery and grid costs." },
+    { "id": "uschina-taiwan", "from": "uschina", "to": "taiwan", "type": "Accelerates", "strength": "Medium", "mech": "Deepening decoupling lowers the economic cost of conflict; reshoring may erode the silicon shield." },
+    { "id": "uschina-debt", "from": "uschina", "to": "debt", "type": "Accelerates", "strength": "Medium", "mech": "Tariffs and industrial subsidies add inflationary and fiscal pressure." },
+    { "id": "taiwan-uschina", "from": "taiwan", "to": "uschina", "type": "Triggers", "strength": "High", "mech": "A blockade or invasion would sever leading-edge chip supply and force a hard economic split." },
+    { "id": "taiwan-ai", "from": "taiwan", "to": "ai", "type": "Triggers", "strength": "High", "mech": "Taiwan produces nearly all leading-edge AI logic chips through at least 2028." },
+    { "id": "taiwan-debt", "from": "taiwan", "to": "debt", "type": "Triggers", "strength": "High", "mech": "A major cross-strait shock would hit global GDP and trigger emergency defense spending." },
+    { "id": "uspol-uschina", "from": "uspol", "to": "uschina", "type": "Accelerates", "strength": "High", "mech": "Executive tariff swings and bipartisan containment drive geoeconomic fragmentation." },
+    { "id": "uspol-ukraine", "from": "uspol", "to": "ukraine", "type": "Accelerates", "strength": "High", "mech": "Uncertain US security commitments force Europe into rapid, costly rearmament." },
+    { "id": "uspol-debt", "from": "uspol", "to": "debt", "type": "Accelerates", "strength": "High", "mech": "Divided-government gridlock blocks fiscal consolidation and raises budget-standoff risk." },
+    { "id": "uspol-taiwan", "from": "uspol", "to": "taiwan", "type": "Accelerates", "strength": "Medium", "mech": "Mixed US alliance signals complicate deterrence in the Indo-Pacific." },
+    { "id": "ukraine-debt", "from": "ukraine", "to": "debt", "type": "Accelerates", "strength": "High", "mech": "NATO's 5% GDP defense commitment and war spending strain European and global budgets." },
+    { "id": "ukraine-cyber", "from": "ukraine", "to": "cyber", "type": "Accelerates", "strength": "Medium", "mech": "Russia's hybrid campaign expands cyberattacks and disinformation across Europe and the US." },
+    { "id": "ai-climate", "from": "ai", "to": "climate", "type": "Accelerates", "strength": "High", "mech": "Hyperscaler buildout drives data-center power toward 945 TWh by 2030, straining grids." },
+    { "id": "ai-cyber", "from": "ai", "to": "cyber", "type": "Accelerates", "strength": "High", "mech": "Frontier models lower the cost of automated cyber intrusion and synthetic disinformation." },
+    { "id": "ai-uschina", "from": "ai", "to": "uschina", "type": "Accelerates", "strength": "High", "mech": "The frontier AI race turns compute and chips into the core arena of superpower rivalry." },
+    { "id": "ai-debt", "from": "ai", "to": "debt", "type": "Constrains", "strength": "Medium", "mech": "Realized productivity gains could lift growth and tax receipts; a capex bust would do the reverse." },
+    { "id": "climate-ai", "from": "climate", "to": "ai", "type": "Constrains", "strength": "High", "mech": "Grid bottlenecks, transformer backlogs and extreme heat cap how fast data centers can scale." },
+    { "id": "climate-debt", "from": "climate", "to": "debt", "type": "Accelerates", "strength": "Medium", "mech": "Rising catastrophe losses ($148B trend year) and transition subsidies add fiscal strain." },
+    { "id": "debt-ai", "from": "debt", "to": "ai", "type": "Constrains", "strength": "Medium", "mech": "Higher real yields raise the cost of financing $800–900B of annual AI capex; a recession triggers restructuring." },
+    { "id": "demo-debt", "from": "demo", "to": "debt", "type": "Accelerates", "strength": "High", "mech": "Shrinking workforces and rising pension/healthcare costs push structural deficits higher." },
+    { "id": "demo-ai", "from": "demo", "to": "ai", "type": "Accelerates", "strength": "Medium", "mech": "Labor shortages cushion displacement while pulling firms toward AI and robotics automation." },
+    { "id": "cyber-uspol", "from": "cyber", "to": "uspol", "type": "Accelerates", "strength": "High", "mech": "AI-amplified disinformation erodes institutional trust and deepens polarization." }
+  ]
+}

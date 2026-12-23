@@ -1,0 +1,49 @@
+{
+  "title": "World Forces Situation Room",
+  "shortTitle": "SITROOM",
+  "subtitle": "Top 10 converging world forces, AI bottlenecks, and curated world events",
+  "asOf": "2026-12-22",
+  "asOfLabel": "Data as of Dec 22, 2026",
+  "feedStatus": "curated",
+  "feedStatusLabel": "Curated snapshot — not a live wire",
+  "classification": "Independent synthesis",
+  "overview": "Late 2026 is defined by five overlapping pressures: an active Gulf war choking oil and LNG flows, US–China geoeconomic fragmentation, Western political volatility after the US midterms, a decade-long European rearmament, and an $800–900B AI buildout running into grid and adoption limits.",
+  "scoreNote": "Each figure is a market or forecaster probability where a liquid market exists, or Wiggin's 0–100 expectation score anchored on institutional outlooks; every deep dive states which.",
+  "hormuzCallout": {
+    "lead": "Markets disagree with the IMF on Hormuz.",
+    "body": "The IMF's October baseline assumed Strait of Hormuz traffic resumes in March 2027. Polymarket gives ~11% by Mar 31 and ~33% by end-2027, and Kalshi 50% before Jul 2028, making the IMF path the optimistic case."
+  },
+  "timelineNote": "Structural curves (US–China rivalry, AI transformation, climate/grid stress, aging, cyber, debt, Taiwan) climb over the decade. Acute shocks (Hormuz, US midterm/2028 political volatility) peak in 2027–2028.",
+  "years": ["2027", "2028", "2030", "2032", "2035"],
+  "horizons": {
+    "near": { "label": "Near (2027–28)", "years": ["2027", "2028"] },
+    "medium": { "label": "Medium (2030)", "years": ["2030"] },
+    "long": { "label": "Long (2032–35)", "years": ["2032", "2035"] }
+  },
+  "categories": ["Geopolitics", "Macro & Markets", "Technology", "Society & Resources"],
+  "metrics": [
+    { "value": "~33%", "label": "Hormuz normal by end-2027", "detail": "Polymarket (~11% by Mar 31)", "basis": "market-implied" },
+    { "value": "6%", "label": "Firms with 5%+ EBIT from AI", "detail": "McKinsey Dec 2026 (flat YoY)", "basis": "analyst consensus" },
+    { "value": "5% GDP", "label": "NATO defense target by 2035", "detail": "Hague Summit pledge", "basis": "analyst consensus" },
+    { "value": "56.3%", "label": "US dollar share of FX reserves", "detail": "IMF COFER Q3 2026", "basis": "analyst consensus" }
+  ],
+  "tensionBands": [
+    { "min": 0, "max": 24, "id": "watch", "label": "WATCH" },
+    { "min": 25, "max": 49, "id": "elevated", "label": "ELEVATED" },
+    { "min": 50, "max": 74, "id": "high", "label": "HIGH" },
+    { "min": 75, "max": 100, "id": "severe", "label": "SEVERE" }
+  ],
+  "tensionNote": "Tension readout is the force's own probability or expectation score for the selected year, banded for the ops display. It is not a separate model.",
+  "defaultYear": "2027",
+  "defaultForceId": "hormuz",
+  "defaultBottleneckId": "grid",
+  "views": [
+    { "id": "room", "label": "Situation" },
+    { "id": "network", "label": "Network" },
+    { "id": "timeline", "label": "Timeline" },
+    { "id": "bottlenecks", "label": "Bottlenecks" },
+    { "id": "events", "label": "Events" },
+    { "id": "changelog", "label": "What changed" },
+    { "id": "method", "label": "Method" }
+  ]
+}

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>World Forces Situation Room</title>
+    <script>
+      const path = window.location.pathname.replace(/^\/situation-room\/?/, '')
+      const hash = window.location.hash || (path ? '#/' + path.replace(/\/$/, '') : '#/room')
+      window.location.replace('/situation-room/' + hash)
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to the situation room…</p>
+  </body>
+</html>

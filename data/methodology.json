@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-12-22",
+  "summary": "This set of ten forces was rebuilt independently from first principles on Dec 22, 2026, without anchoring on prior starter examples. Candidates were tallied across late-2026 horizon scans—WEF Global Risks Report 2026, Eurasia Group Top Risks 2026, Munich Security Report 2026, US ODNI Annual Threat Assessment 2026, IMF WEO Oct 2026, BlackRock and Goldman Sachs 2027 outlooks, IEA, UN/ILO, SIPRI 2026, and Polymarket/Kalshi/Metaculus—and ranked by global impact × probability × causal centrality (how many other forces they drive).",
+  "selection": [
+    { "label": "Added in independent review", "value": "US Political Volatility & Western Institutional Fracture; Russia–Ukraine War & European Rearmament; Cyber & AI-Driven Information Warfare" },
+    { "label": "Merged to remove double-counting", "value": "Semiconductor Reshoring folded into US–China Geoeconomic & Tech Rivalry; AI Compute & Grid split cleanly between Frontier AI and Climate & Grid Strain (plus #1 in Bottleneck Watchlist)" },
+    { "label": "Removed from Top 10", "value": "AI-Accelerated Biotech & Longevity (moved to Honorable Mentions; clinical trials mute macro impact before 2030)" },
+    { "label": "Kept on independent merit", "value": "China–Taiwan Conflict and Frontier AI & Work both recur across ODNI, WEF, CSIS, BlackRock and Goldman on their own merits" }
+  ],
+  "scoreRules": [
+    "Where a liquid prediction market exists, the series uses that market-implied probability and says so.",
+    "Where a named forecaster probability exists (Metaculus), the series uses that figure and says so.",
+    "Where the source analysis interpolated a year, the label is our estimate and the note says interpolated.",
+    "Otherwise the 0–100 figure is Wiggin's expectation score, labeled our estimate.",
+    "Do not mix these labels. Do not invent a new probability to fill a gap."
+  ],
+  "honorable": [
+    { "id": "nuclear", "name": "Post-arms-control nuclear proliferation", "why": "Extreme impact, lower near-term probability; partially channeled through Russia, Iran and US–China.", "evidence": "New START expired Feb 5, 2026 with no successor; SIPRI 2026 counts 9,745 stockpiled warheads (+130 YoY) and China at ~620; Metaculus gives ~25% chance of a non-test detonation before 2035." },
+    { "id": "globalsouth", "name": "Global South / India rise & multipolarity", "why": "Major secular trend, slower near-term shock cadence; dollar-share erosion is tracked inside Debt & Monetary.", "evidence": "India real GDP grew 7.9% YoY in Q3 2026 (IMF forecasts 7.0% in 2026–27; $4.06T → $4.52T); US dollar share of FX reserves eased to 56.33% in Q3 2026 (IMF COFER)." },
+    { "id": "biotech", "name": "AI-accelerated biotech & longevity", "why": "Removed from prior Top 10: transformative over 15+ years, but clinical trials mute macro impact before 2030.", "evidence": "Insilico's rentosertib began the first Phase III of a generative-AI drug in 2026 (approval ~2029–30); FDA approved Lilly's oral GLP-1 Foundayo Apr 2026; Intellia in-body CRISPR PDUFA Mar 10, 2027." },
+    { "id": "pandemic", "name": "Pandemic & biosecurity risk", "why": "Severe tail risk, low baseline probability today.", "evidence": "WHO (Dec 2026): H5N1 remains widespread in animals with 1,367 recent FAO outbreaks, but no sustained human-to-human transmission." },
+    { "id": "robots", "name": "Home & humanoid robotics", "why": "Original starter example, not yet a standalone world force; folded into Frontier AI & Work and Aging & Labor.", "evidence": "Metaculus median for a reliable general household robot is Jan 2031; Morgan Stanley sees ~10% of US households owning one by 2050." }
+  ],
+  "namedSourcesWithoutUrl": [
+    "Goldman Sachs (Hormuz / Brent outlook)",
+    "EIA",
+    "CNA",
+    "TSMC",
+    "Businesskorea",
+    "BlackRock 2027 Outlook",
+    "J.P. Morgan (hyperscaler capex)",
+    "Census BTOS",
+    "Gartner",
+    "IMF COFER Q3 2026",
+    "BLS",
+    "AP News (Nov 2026 midterms)",
+    "NATO",
+    "Polymarket (ceasefire odds; recession odds)",
+    "USNI News",
+    "Metaculus Q21822",
+    "Swiss Re",
+    "UN DESA",
+    "Reuters",
+    "Morgan Stanley",
+    "SIPRI 2026",
+    "WHO",
+    "FAO",
+    "Calyx Intelligence",
+    "Heatmap Pro",
+    "FDA",
+    "MIT NANDA"
+  ]
+}
