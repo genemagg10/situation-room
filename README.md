@@ -28,3 +28,5 @@ Edit the JSON files in `data/` as described in [DATA.md](DATA.md). Push to `main
 ## Hosting
 
 GitHub Pages project site, source: GitHub Actions. No server routes, secrets, or sign-in.
+
+One-time setup: in the repository settings, open Pages and set Source to GitHub Actions. After that, every push to `main` rebuilds and deploys the site.
